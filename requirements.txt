@@ -1,0 +1,8 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+membit>=0.1.0
+That’s all you need based on the current code:
+
+* streamlit – the web app framework
+* pandas – for the DataFrame and CSV export
+* membit – for AsyncMembitClient
